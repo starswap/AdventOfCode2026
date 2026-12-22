@@ -1,6 +1,7 @@
 mod d01;
 mod d02;
+mod d03;
 
 fn main() {
-    d02::main();
+    d03::main();
 }
