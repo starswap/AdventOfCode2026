@@ -10,7 +10,7 @@ pub fn main() {
     
     chunked.sort_by(|(_, count), (_, count2)| count2.cmp(count));
     let part_1: i32 = chunked.iter().take(3).map(|(value, _)| value).product();
-    println!("Part 1 {part_1}");
+    println!("Part 1: {part_1}");
     let part_2: i32 = chunked.iter().rev().take(3).map(|(value, _)| value).product();
-    println!("Part 2 {part_2}");
+    println!("Part 2: {part_2}");
 }
