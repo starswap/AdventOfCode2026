@@ -6,9 +6,9 @@ mod d05;
 mod d06;
 mod d07;
 mod d08;
-mod d09_two;
 mod d09;
+mod d10;
 
 fn main() {
-    d09::main();
+    d10::main();
 }
