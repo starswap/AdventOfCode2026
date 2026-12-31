@@ -22,7 +22,6 @@ fn parse(button_string: &str) -> Button {
         st if st.contains("*") => Multiply(st[1..].parse().unwrap()),
         st if st.contains("/") => Divide(st[1..].parse().unwrap()),
         st => {
-            println!("{st}");
             let (from, to) = st.split_once("->").unwrap();
             Replace(from.parse().unwrap(), to.parse().unwrap())
         }

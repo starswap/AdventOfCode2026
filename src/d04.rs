@@ -44,11 +44,9 @@ fn key_length(barcode: &str) -> usize {
 
 pub fn main() {
     let file = fs::read_to_string("input/04/input.txt").expect("Should have been able to read file.");
-    // let part1: usize = file.trim().lines().map(key_length).sum();
-    let size = file.replace("\n", "").len();
-    println!("{size}");
+    let part1: usize = file.trim().lines().map(key_length).sum();
     let part2 = key_length(&file.replace("\n", ""));
 
-    // println!("Part 1: {part1}");
+    println!("Part 1: {part1}");
     println!("Part 2: {part2}");
 }

@@ -1,4 +1,4 @@
-use std::{cmp::max, collections::{HashSet}, fs};
+use std::{collections::{HashSet}, fs};
 
 
 pub fn main() {
@@ -16,7 +16,6 @@ pub fn main() {
     }
 
     let n_sq = al.iter().filter(|vs| !vs.is_empty()).count();
-    println!("{n_sq}");
     let n: usize = n_sq.isqrt();
     let mut grid: Vec<Vec<usize>> = vec![vec![0; n]; n];
     let mut seen: HashSet<usize> = HashSet::new();
@@ -37,8 +36,6 @@ pub fn main() {
         grid[r][c] = i;
         seen.insert(i);
         
-        // println!("{:?} {:?} {:?} {:?} {:?} {:?} {:?} {:?} {:?}", r, c, i, al[i], seen.contains(&605), seen.contains(&994), seen.contains(&948), seen.contains(&974), seen.contains(&1413));
-
         let mut options: Vec<&usize> = al[i].iter().filter(|j: &&usize| !seen.contains(*j) && al[**j].iter().filter(|k| !seen.contains(*k)).count() <= 2).collect();
         options.sort_by(|j1, j2| 
             al[**j1].len().cmp(
@@ -65,7 +62,7 @@ pub fn main() {
     seen.insert(i);
 
     println!("Part 1: {}", grid[n / 2][n / 2] + 1);
-    println!("Part 2: Work out manually from location delta of 0, 1, 2 and 2025");
+    println!("Part 2: Work out manually from location delta of 0, 1, 2 and 2025 (see above)");
 
 
 }

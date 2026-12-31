@@ -287,9 +287,9 @@ pub fn main() {
     derive(&mut grid, w, h);
 
     println!("Part 1: {}", print_time(&grid));
-    for row in &grid {
-        println!("{}", row.iter().collect::<String>())
-    }
+    // for row in &grid {
+    //     println!("{}", row.iter().collect::<String>())
+    // }
 
     let mut holes: VecDeque<(usize, usize)> = VecDeque::new();
     for r in 0..h {
